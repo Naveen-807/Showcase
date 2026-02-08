@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FrankyDocs — SUPER Neat DeFi in a Doc</title>
+    <meta name="description"
+        content="Turn any Google Doc into a multi-chain DeFi treasury. Zero wallet install required. Clean. Neat. SUPER.">
+    <link rel="icon" type="image/png" href="assets/franky-logo-v3.png">
+    <link rel="shortcut icon" type="image/x-icon" href="assets/franky-logo-v3.png">
+    <link rel="apple-touch-icon" href="assets/franky-logo-v3.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Outfit:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+
+<body>
+    <!-- SUPER Pong Canvas Background -->
+    <canvas id="super-pong-canvas" aria-label="FrankyDocs SUPER Animation"></canvas>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="logo-container">
+                <img src="assets/franky-logo-v3.png" alt="FrankyDocs Logo" class="franky-logo">
+            </div>
+            <h1 class="pixel-text">SUPER</h1>
+            <h2 class="pixel-text-sub">DOCS IS ALL YOU NEED</h2>
+            <button class="cta-button" onclick="scrollToSection('get-started')">INITIALIZE_AGENT.EXE</button>
+        </div>
+    </section>
+
+    <!-- Get Started Section -->
+    <section id="get-started" class="get-started">
+        <div class="container">
+            <h2 class="section-title">Automate Your Treasury</h2>
+            <p class="section-desc">
+                FrankyDocs transforms Google Docs into a powerful multi-chain DeFi treasury. By sharing a document with
+                our autonomous agent, you gain instant access to a multi-sig wallet, DeepBook V3 trading, and gasless
+                approvals via NitroRPC—all within a familiar, neat interface.
+            </p>
+            <a href="#how-it-works" class="how-link">How it works →</a>
+
+            <div class="content-grid">
+                <!-- Features Accordion Column -->
+                <div class="features-column">
+                    <h3 class="column-title">Key Capabilities</h3>
+                    <div class="feature-accordion">
+                        <details open>
+                            <summary>Multi-Chain Treasury Management</summary>
+                            <p>Manage assets across Sui, Arc, and Yellow Network from a single neat document. One
+                                interface, absolute control.</p>
+                        </details>
+                        <details>
+                            <summary>Team-Native Multi-Sig</summary>
+                            <p>Native N-of-M quorum. Team members approve execution by signing specialized links
+                                directly from their browsers.</p>
+                        </details>
+                        <details>
+                            <summary>DeepBook V3 Liquidity</summary>
+                            <p>Place limit orders and manage CLOB trading cycles directly. Professional liquidity
+                                management via natural language.</p>
+                        </details>
+                        <details>
+                            <summary>Gasless Approvals (Yellow)</summary>
+                            <p>NitroRPC state channels allow signers to approve transactions without paying gas. Sign
+                                once, execute forever.</p>
+                        </details>
+                    </div>
+                </div>
+
+                <!-- Setup Steps Column -->
+                <div class="howto-column">
+                    <h3 id="how-it-works" class="column-title">Setup Protocol</h3>
+                    <ol class="steps-list">
+                        <li>
+                            <strong>01. Create Google Doc</strong>
+                            <p>Start a new document. Title it <code>[FrankyDocs] Team Treasury</code></p>
+                        </li>
+                        <li>
+                            <strong>02. Share with Agent</strong> <span class="wait-badge">(wait ~5 mins)</span>
+                            <div class="agent-email-box">
+                                <code id="agent-email">frankydocs@frankydocs.iam.gserviceaccount.com</code>
+                                <button class="copy-btn" onclick="copyEmail()">
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2.5">
+                                        <rect x="9" y="9" width="13" height="13" rx="2" ry="2" />
+                                        <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
+                                    </svg>
+                                </button>
+                            </div>
+                        </li>
+                        <li>
+                            <strong>03. Execution Interface</strong>
+                            <p>The agent initializes your command tables. Type to trade, bridge, or payout.</p>
+                        </li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Commands Section -->
+    <section class="commands-section">
+        <div class="container">
+            <h2 class="section-title">Command Primitives</h2>
+            <div class="commands-grid">
+                <div class="command-group">
+                    <h4>💰 Treasury</h4>
+                    <div class="cmd-item"><code>DW PAYOUT 100 USDC TO 0x...</code></div>
+                    <div class="cmd-item"><code>DW BRIDGE 50 SUI TO ARC</code></div>
+                    <div class="cmd-item"><code>DW TREASURY_SYNC</code></div>
+                </div>
+                <div class="command-group">
+                    <h4>� Trading</h4>
+                    <div class="cmd-item"><code>DW LIMIT_BUY SUI 100 @ 2.5</code></div>
+                    <div class="cmd-item"><code>DW MARKET_SELL USDC 500</code></div>
+                    <div class="cmd-item"><code>DW LIQUIDITY_CHECK</code></div>
+                </div>
+                <div class="command-group">
+                    <h4>⚡ Sessions</h4>
+                    <div class="cmd-item"><code>DW SESSION_CREATE 24h</code></div>
+                    <div class="cmd-item"><code>DW SESSION_CLOSE</code></div>
+                    <div class="cmd-item"><code>DW NITRO_SYNC</code></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-logo">
+                <img src="assets/franky-logo-v3.png" alt="FrankyDocs">
+                <span>FrankyDocs</span>
+            </div>
+            <p>Built for HackMoney 2026. Fast. Neat. SUPER.</p>
+            <a href="https://github.com" target="_blank">View GitHub</a>
+        </div>
+    </footer>
+
+    <!-- Copy Toast -->
+    <div id="copy-toast" class="copy-toast">ADDRESS_COPIED</div>
+
+    <script src="scripts/main.js"></script>
+</body>
+
+</html>

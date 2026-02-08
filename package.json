@@ -1,0 +1,13 @@
+{
+    "name": "frankydocs",
+    "version": "1.0.0",
+    "description": "FrankyDocs - DeFi in a Google Doc Showcase",
+    "main": "index.html",
+    "scripts": {
+        "start": "serve .",
+        "deploy": "vercel --prod"
+    },
+    "dependencies": {
+        "serve": "^14.2.0"
+    }
+}
